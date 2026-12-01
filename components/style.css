@@ -80,3 +80,25 @@ ol, ul {
     width: 33%;
     aspect-ratio: 4 / 2;
 }
+
+/******************** LAYOUT ********************/
+
+.flex-collection {
+    display: flex;
+    flex-wrap: wrap;
+    /* allows the flexbox to overflow
+        into the next line */
+
+    gap: 1rem;
+}
+
+/* > - the next class has to be a direct child */
+.flex-collection > .card {
+    flex-grow: 1;
+    flex-shrink: 1;
+    /* allows the element to resize
+        where possible */
+
+    flex-basis: 15rem;
+    /* the ideal minimum size */
+}
